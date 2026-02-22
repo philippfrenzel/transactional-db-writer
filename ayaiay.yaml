@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: transactional-db-writer
+  version: 1.0.0
+  display_name: Transactional DB Writer — Atomarer Schreibvorgang
+  description: >-
+    Fuehrt atomare Datenbank-Schreibvorgaenge basierend auf einem validierten WritePlan durch. Garantiert Transaktionssicherheit, erstellt Audit-Log und unterstuetzt Rollback bei Fehlern.
+  repository: https://github.com/philippfrenzel/transactional-db-writer
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - database
+    - transaction
+    - atomic-write
+    - audit-log
+    - rollback
+    - pipeline
+
+spec:
+  skills:
+    - name: transactional-db-writer
+      display_name: Transactional DB Writer — Atomarer Schreibvorgang
+      description: >-
+        4-Schritt-Workflow: Pre-Write Snapshot, atomarer Schreibvorgang, Deferred-Verarbeitung, WriteResult und Audit-Log.
+      path: ./skills/SKILL.md
+      tags:
+        - datenbank
+        - transaktion
+        - pipeline
+
+  instructions:
+    - name: db-security-reference
+      display_name: DB Security Reference
+      description: >-
+        Zugriffsregeln, ACID-Eigenschaften, Daten-Sanitaerung, Snapshot-Management und DSG/DSGVO-Konformitaet.
+      path: ./references/db-security-reference.md
+      tags:
+        - sicherheit
+        - referenz
